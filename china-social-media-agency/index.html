@@ -33,6 +33,7 @@
     /* This page's own sections. The header, menu, cards and footer are the site's (styles.min.css). */
     .csa-hero { padding: 120px 0 96px; }
     .csa-hero h1 { font-size: clamp(2.3rem, 6vw, 3.875rem); line-height: 1.1; max-width: 15em; margin: 0 auto .45em; }
+    .csa-br { display: none; }
     .csa-hero p.lede { max-width: 760px; margin: 0 auto 2em; text-align: center; font-size: clamp(1.05rem, 2.2vw, 1.3rem); color: #ddd; }
     .csa-band { padding: 96px 0; }
     .csa-band h2 { font-size: clamp(1.75rem, 4vw, 2.625rem); margin: 0 0 1.1em; }
@@ -54,7 +55,7 @@
     .csa-rows p { margin: 0; color: #444; line-height: 1.55; }
     .csa-note { margin: 22px 0 0; color: #666; font-size: .95rem; }
     .csa-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 56px; }
-    .csa-step .n { font-family: "ambroise-francois-std", "ambroise-fallback", "ambroise-fallback-android", serif; font-weight: 600; font-size: 1.3rem; color: #888; }
+    .csa-step .n { font-family: "ambroise-francois-std", "ambroise-fallback", "ambroise-fallback-android", serif; font-weight: 600; font-size: 1.3rem; color: #666; }
     .csa-step h3 { font-size: 1.7rem; line-height: 1.15; margin: .2em 0 .4em; }
     .csa-step p { margin: 0; color: #444; line-height: 1.6; }
     .csa-work { padding: 96px 0; }
@@ -85,6 +86,7 @@
     }
     @media (max-width: 600px) {
       .csa-hero { padding: 64px 0 60px; }
+      .csa-br { display: inline; }
       .csa-band, .csa-work { padding: 52px 0; }
       .csa-platforms { grid-template-columns: 1fr; gap: 36px; }
       .csa-rows li { grid-template-columns: 1fr; gap: 4px; padding: 16px 0; }
@@ -294,7 +296,7 @@
 
   <section class="hero hero--dark csa-hero fade-section is-visible has-animated">
     <div class="container">
-      <h1>China Social Media Agency for Western Brands</h1>
+      <h1>China Social Media Agency<br class="csa-br"> for Western Brands</h1>
       <p class="lede">Qumin plans and runs WeChat, Xiaohongshu (RED), Douyin and Weibo for Western consumer brands: strategy, content, creators and community, from one team in London and Shanghai.</p>
       <div class="lp-cta-row"><a class="lp-btn" href="#enquire">Talk to Our China Team</a></div>
       <p class="lp-contact">Or email <a href="mailto:hello@qumin.com">hello@qumin.com</a> &middot; 10 Greenland Street, London NW1 0ND &middot; teams in London, Shanghai and Dubai</p>
@@ -376,7 +378,7 @@
     </section>
     <section class="container csa-work-grid grid grid--3">
     <article class="card fade-section">
-      <a class="card-link" href="/work/glashutte/" aria-label="View the Glashütte Original case study">
+      <a class="card-link" href="/work/glashutte/">
         <picture><source type="image/avif" srcset="/assets/images/glashutte-case-card.avif"><img src="/assets/images/glashutte-case-card.jpg" alt="Glashütte Original, Qumin work in China" width="900" height="600" loading="lazy" decoding="async"></picture>
         <div class="card-meta">
           <strong>Glashütte Original</strong>
@@ -386,7 +388,7 @@
       </a>
     </article>
     <article class="card fade-section">
-      <a class="card-link" href="/work/vuori/" aria-label="View the Vuori case study">
+      <a class="card-link" href="/work/vuori/">
         <picture><source type="image/avif" srcset="/assets/images/vuori-case-card.avif"><img src="/assets/images/vuori-case-card.jpg" alt="Vuori, Qumin work in China" width="900" height="600" loading="lazy" decoding="async"></picture>
         <div class="card-meta">
           <strong>Vuori</strong>
@@ -396,7 +398,7 @@
       </a>
     </article>
     <article class="card fade-section">
-      <a class="card-link" href="/work/moxy/" aria-label="View the Moxy case study">
+      <a class="card-link" href="/work/moxy/">
         <picture><source type="image/avif" srcset="/assets/images/moxy-case-card.avif"><img src="/assets/images/moxy-case-card.jpg" alt="Moxy, Qumin work in China" width="900" height="600" loading="lazy" decoding="async"></picture>
         <div class="card-meta">
           <strong>Moxy</strong>
@@ -406,7 +408,7 @@
       </a>
     </article>
     <article class="card fade-section">
-      <a class="card-link" href="/work/stone-island/" aria-label="View the Stone Island case study">
+      <a class="card-link" href="/work/stone-island/">
         <picture><source type="image/avif" srcset="/assets/images/stone-island-case-card.avif"><img src="/assets/images/stone-island-case-card.jpg" alt="Stone Island, Qumin work in China" width="900" height="600" loading="lazy" decoding="async"></picture>
         <div class="card-meta">
           <strong>Stone Island</strong>
@@ -416,7 +418,7 @@
       </a>
     </article>
     <article class="card fade-section">
-      <a class="card-link" href="/work/manu/" aria-label="View the Manchester United case study">
+      <a class="card-link" href="/work/manu/">
         <picture><source type="image/avif" srcset="/assets/images/manu-case-card.avif"><img src="/assets/images/manu-case-card.jpg" alt="Manchester United, Qumin work in China" width="900" height="600" loading="lazy" decoding="async"></picture>
         <div class="card-meta">
           <strong>Manchester United</strong>
@@ -426,7 +428,7 @@
       </a>
     </article>
     <article class="card fade-section">
-      <a class="card-link" href="/work/funko/" aria-label="View the Funko case study">
+      <a class="card-link" href="/work/funko/">
         <picture><source type="image/avif" srcset="/assets/images/funko-case-card.avif"><img src="/assets/images/funko-case-card.jpg" alt="Funko, Qumin work in China" width="900" height="600" loading="lazy" decoding="async"></picture>
         <div class="card-meta">
           <strong>Funko</strong>
